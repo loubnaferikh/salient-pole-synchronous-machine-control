@@ -215,9 +215,6 @@ Les grandeurs étudiées sont :
 
 ![Courant if en boucle ouverte](screenshots/open_loop_if.png)
 
-#### Tension de sortie de l’onduleur en boucle ouverte
-
-![Tension de sortie de l’onduleur en boucle ouverte](screenshots/open_loop_inverter_voltage.png)
 
 ### Interprétation
 
